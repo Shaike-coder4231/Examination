@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Курсы - Образовательный центр</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Образовательный центр</h1>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="courses.html" class="active">Курсы</a></li>
+                        <li><a href="index.html#contacts">Контакты</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Список курсов -->
+    <section class="courses-section">
+        <div class="container">
+            <h2>Наши курсы</h2>
+            <div class="courses-grid" id="coursesContainer">
+                <!-- Курсы будут загружены через JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Форма записи -->
+    <section class="enrollment-form">
+        <div class="container">
+            <h2>Записаться на курс</h2>
+            <form id="enrollmentForm">
+                <div class="form-group">
+                    <label for="fullName">ФИО:</label>
+                    <input type="text" id="fullName" name="fullName" required placeholder="Иванов Иван Иванович">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Телефон:</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="+7(___)-___-__-__" maxlength="17">
+                    <small class="hint">Формат: +7(XXX)-XXX-XX-XX</small>
+                </div>
+                <div class="form-group">
+                    <label for="email">Электронная почта:</label>
+                    <input type="email" id="email" name="email" required placeholder="example@mail.ru">
+                </div>
+                <div class="form-group">
+                    <label for="courseSelect">Выберите курс:</label>
+                    <select id="courseSelect" name="courseSelect" required>
+                        <option value="">-- Выберите курс --</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" id="agree" name="agree" required>
+                        Согласен(на) на обработку персональных данных
+                    </label>
+                </div>
+                <button type="submit" class="btn btn-primary">Записаться</button>
+            </form>
+            <div id="formMessage" class="form-message"></div>
+        </div>
+    </section>
+
+    <!-- Подключаем скрипты -->
+    <script src="js/phone-mask.js"></script>
+    <script src="js/courses.js"></script>
+</body>
+</html>

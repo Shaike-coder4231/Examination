@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Образовательный центр</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Образовательный центр</h1>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html" class="active">Главная</a></li>
+                        <li><a href="courses.html">Курсы</a></li>
+                        <li><a href="#contacts">Контакты</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Главный баннер -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Обучение новым навыкам</h2>
+                <p>Начните свой путь к успеху вместе с нами</p>
+                <a href="courses.html" class="btn btn-primary">Записаться на курс</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества компании -->
+    <section class="advantages" id="advantages">
+        <div class="container">
+            <h2>Наши преимущества</h2>
+            <div class="advantages-grid">
+                <div class="advantage-item">
+                    <div class="advantage-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3>Квалифицированные педагоги</h3>
+                    <p>Наши преподаватели имеют опыт работы за рубежом и являются носителями языка</p>
+                </div>
+                <div class="advantage-item">
+                    <div class="advantage-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Гибкий график занятий</h3>
+                    <p>Выбор удобного расписания в группах до 8 человек или индивидуальные занятия</p>
+                </div>
+                <div class="advantage-item">
+                    <div class="advantage-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Сертификаты</h3>
+                    <p>Все выпускники получают сертификаты государственного образца</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Слайдер с отзывами -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2>Отзывы наших студентов</h2>
+            <div class="slider-container">
+                <div class="slider-wrapper">
+                    <div class="slide active">
+                        <div class="testimonial-card">
+                            <div class="testimonial-photo">
+                                <i class="fas fa-user-circle"></i>
+                            </div>
+                            <p class="testimonial-text">"Замечательные преподаватели! Благодаря их профессионализму я за 3 месяца выучил английский язык на разговорном уровне. Очень рекомендую!"</p>
+                            <p class="testimonial-author">Алексей Иванов</p>
+                            <p class="testimonial-position">Студент курса "Английский за 3 месяца"</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-photo">
+                                <i class="fas fa-user-circle"></i>
+                            </div>
+                            <p class="testimonial-text">"Прошел курс Python-разработчика. Отличная программа, много практики. Сейчас работаю разработчиком в крупной компании."</p>
+                            <p class="testimonial-author">Екатерина Смирнова</p>
+                            <p class="testimonial-position">Выпускник курса "Python-разработчик"</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-photo">
+                                <i class="fas fa-user-circle"></i>
+                            </div>
+                            <p class="testimonial-text">"Курс по веб-дизайну превзошел все ожидания. Теперь создаю макеты для крупных брендов. Спасибо за крутой опыт!"</p>
+                            <p class="testimonial-author">Дмитрий Петров</p>
+                            <p class="testimonial-position">Веб-дизайнер, выпускник 2024</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <button class="slider-btn prev" onclick="changeSlide(-1)">&#10094;</button>
+                    <div class="slider-dots">
+                        <span class="dot active" onclick="currentSlide(0)"></span>
+                        <span class="dot" onclick="currentSlide(1)"></span>
+                        <span class="dot" onclick="currentSlide(2)"></span>
+                    </div>
+                    <button class="slider-btn next" onclick="changeSlide(1)">&#10095;</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал с контактной информацией (№16 из таблицы) -->
+    <footer id="contacts">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Образовательный центр</h3>
+                    <p>Инвестируйте в свои знания - они всегда окупаются</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <ul class="contacts-list">
+                        <li><i class="fas fa-map-marker-alt"></i> наб. Кремлевская, 2</li>
+                        <li><i class="fas fa-phone"></i> 7 (495) 222-33-44</li>
+                        <li><i class="fas fa-envelope"></i> kremlin2@mail.ru</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Режим работы</h3>
+                    <p>Пн-Пт: 9:00 - 20:00</p>
+                    <p>Сб: 10:00 - 17:00</p>
+                    <p>Вс: выходной</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Образовательный центр. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

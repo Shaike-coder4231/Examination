@@ -1,0 +1,28 @@
+/* Стили для поля телефона с маской */
+#phone {
+    font-family: 'Courier New', monospace;
+    letter-spacing: 1px;
+    font-size: 1.1rem;
+}
+
+.hint {
+    display: block;
+    color: #7f8c8d;
+    font-size: 0.85rem;
+    margin-top: 0.3rem;
+}
+
+#phone.valid {
+    border-color: #28a745;
+    background-color: #f0fff4;
+}
+
+#phone.invalid {
+    border-color: #dc3545;
+    background-color: #fff5f5;
+}
+
+/* Анимация для индикации правильности */
+#phone {
+    transition: all 0.3s ease;
+}
